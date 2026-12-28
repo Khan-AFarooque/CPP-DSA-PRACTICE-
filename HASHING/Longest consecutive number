@@ -1,0 +1,37 @@
+
+class Solution {
+public:
+    int longestConsecutive(vector<int>& nums) {
+
+        unordered_map<int,int> mp;
+
+        // Store unique elements
+        for(int x : nums) {
+            mp[x] = 1;
+        }
+
+        int longest = 0;
+
+        // Check every element
+        for(auto i : mp) {
+
+            int num = i.first;
+
+            // Check if previous element exists
+            if(mp.find(num - 1) == mp.end()) {
+
+                int count = 1;
+
+                // Check next consecutive elements
+                while(mp.find(num + 1) != mp.end()) {
+                    num++;
+                    count++;
+                }
+
+                longest = max(longest, count);
+            }
+        }
+
+        return longest;
+    }
+};
