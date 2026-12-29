@@ -24,3 +24,12 @@ DSA JOURNEY ROADMAP
 5. Group Anagrams
 6. Longest Substring Without Repeating Characters
 7. First Unique Character in a String
+
+## **3.Hash function**
+1. Isomorphic Strings
+2. Ransom Note
+3. Word Pattern
+4. Top K Frequent Elements
+5. Longest Consecutive Sequence
+6. 4 sum(arr==0)
+   
