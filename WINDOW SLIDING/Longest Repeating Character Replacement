@@ -1,0 +1,22 @@
+class Solution {
+public:
+    int characterReplacement(string s, int k) {
+        int freq[26]={0};
+        int left = 0;
+        int right = 0;
+        int maxF= 0;
+        int ans = 0;
+        while(right<s.length()){
+            freq[s[right]-'A']++;
+            maxF=max(maxF,freq[s[right]-'A']);
+            int windowsize=right-left+1;
+            if(windowsize-maxF>k){
+                freq[s[left]-'A']--;
+                left++;
+            }
+            ans=max(right-left+1,ans);
+            right++;
+        }
+        return ans;
+    }
+};
